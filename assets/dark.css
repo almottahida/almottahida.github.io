@@ -1,6 +1,5 @@
 /* ===== dark glow theme (experimental) ===== */
-html{--glow:178,92,240;--glow2:236,64,200;}
-html[data-glow="warm"]{--glow:224,145,63;--glow2:198,86,44;}
+html{--glow:206,126,255;--glow2:96,214,255;}
 body.dark{
   background:
     radial-gradient(70% 55% at 50% -8%, rgba(var(--glow),.26), transparent 62%),
@@ -74,3 +73,16 @@ body.dark .wrap{position:relative;z-index:1}
 /* glow gradient for the logo strokes (CSS vars can't be used in presentation attrs) */
 #gs stop:first-child{stop-color:rgb(var(--glow))}
 #gs stop:last-child{stop-color:rgb(var(--glow2))}
+
+/* ===== original logo on a cream badge ===== */
+.logo-badge{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;
+  background:radial-gradient(circle at 50% 38%,#fffdf8,#f3e6d1 70%,#e9d8bd);
+  border:1px solid rgba(255,255,255,.75);
+  box-shadow:0 0 34px rgba(var(--glow),.55),0 0 80px rgba(var(--glow2),.35),inset 0 0 24px rgba(255,255,255,.5)}
+.d-brand .logo-badge{width:72px;height:72px}
+.d-brand .logo-badge svg{width:58px;height:auto}
+.d-logo .logo-badge{width:clamp(190px,26vw,300px);height:clamp(190px,26vw,300px);
+  box-shadow:0 0 60px rgba(var(--glow),.65),0 0 140px rgba(var(--glow2),.45),inset 0 0 40px rgba(255,255,255,.55)}
+.d-logo .logo-badge svg{width:78%;height:auto}
+.d-card-body h3{text-shadow:0 0 14px rgba(var(--glow),.45)}
+.d-sec-title{color:#fdfaff}
