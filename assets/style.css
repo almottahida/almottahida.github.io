@@ -435,3 +435,8 @@ h1,h2,h3,h4{color:var(--wood)}
 .pd .sw-group{background:#f3e5cc}
 .grid-note{background:#f3e5cc}
 .page-head{background:linear-gradient(160deg,#3a2213,#241407)}
+
+/* home category images */
+.cat-img{position:relative}
+.cat-img img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.cat-img .ph-frame{border-radius:0}
