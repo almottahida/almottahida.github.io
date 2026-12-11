@@ -26,4 +26,24 @@
       btn.setAttribute('aria-pressed','true');
     });
   });
+
+  document.querySelectorAll('[data-grid]').forEach(function(grid){
+    var step=12;
+    var cards=[].slice.call(grid.querySelectorAll('.card'));
+    if(cards.length<=step) return;
+    grid.classList.add('is-paged');
+    var shown=0;
+    var btn=document.querySelector('[data-more="'+grid.getAttribute('data-grid')+'"]');
+    function reveal(){
+      var end=Math.min(shown+step,cards.length);
+      for(var i=shown;i<end;i++){cards[i].classList.add('is-shown');}
+      shown=end;
+      if(btn){
+        btn.textContent=shown>=cards.length?'':'شوف المزيد ('+(cards.length-shown)+')';
+        if(shown>=cards.length) btn.hidden=true;
+      }
+    }
+    reveal();
+    if(btn) btn.addEventListener('click',reveal);
+  });
 })();

@@ -379,3 +379,9 @@ p{margin:0 0 1em}
   .card .sw{width:34px;height:34px}
   .pd .sw{width:50px;height:50px}
 }
+
+/* progressive reveal for long category pages */
+.grid.is-paged .card{display:none}
+.grid.is-paged .card.is-shown{display:flex}
+.btn-more{display:block;margin:2rem auto 0}
+.btn-more[hidden]{display:none}
