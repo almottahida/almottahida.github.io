@@ -385,3 +385,25 @@ p{margin:0 0 1em}
 .grid.is-paged .card.is-shown{display:flex}
 .btn-more{display:block;margin:2rem auto 0}
 .btn-more[hidden]{display:none}
+
+/* ===== home v3: براند كبير + أقسام ===== */
+body.home .site-header .brand{display:none}
+.brand-hero{padding:clamp(2.6rem,7vw,5rem) 0 clamp(1.8rem,3vw,2.8rem);background:linear-gradient(180deg,#fbf6ee,#f6ecdc)}
+.brand-hero-in{display:flex;align-items:center;justify-content:center;gap:clamp(1rem,3vw,2.4rem)}
+.brand-hero-in svg{width:clamp(130px,20vw,240px);height:auto;flex:none}
+.brand-name h1{font-size:clamp(3rem,8.5vw,6rem);margin:0;line-height:1;color:var(--wood)}
+.brand-name p{margin:.3rem 0 0;font-size:clamp(1rem,1.9vw,1.35rem);color:var(--muted)}
+.cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.cat-card{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.cat-card:hover{transform:translateY(-4px);box-shadow:0 26px 50px -28px rgba(42,26,17,.6)}
+.ph-frame{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;color:#b09173;background:repeating-linear-gradient(135deg,#f8efe1,#f8efe1 14px,#f3e7d3 14px,#f3e7d3 28px)}
+.ph-frame svg{width:46px;height:46px;opacity:.8}
+.ph-frame span{font-size:.85rem;font-weight:600}
+.cat-card-body{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:1.05rem 1.3rem}
+.cat-card-body h2{font-size:1.35rem;margin:0;color:var(--wood)}
+.cat-card-body span{font-size:.85rem;color:var(--muted)}
+@media (max-width:760px){
+  .cat-grid{grid-template-columns:1fr}
+  .brand-hero-in{flex-direction:column;text-align:center;gap:.8rem}
+  .brand-name h1{font-size:3.2rem}
+}
