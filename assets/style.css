@@ -335,3 +335,47 @@ p{margin:0 0 1em}
 @media (max-width:760px){
   .cat-tiles{grid-template-columns:1fr}
 }
+
+/* ===== v2: أبسط، صور أكبر، دواير لون أوضح ===== */
+.section-head{margin-bottom:1.6rem}
+.section-head h2{margin:0}
+.grid{grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.cat-tiles{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.cat-tile{aspect-ratio:16/11}
+.cat-tile .ov{padding:1.2rem 1.3rem 1rem}
+.cat-tile .ov h3{font-size:1.22rem}
+.card{border-radius:14px}
+.card-body{padding:.9rem 1.1rem 1.1rem}
+.card-body h3{font-size:1.02rem}
+.card-body p{font-size:.86rem}
+.tag{top:.65rem;inset-inline-start:.65rem;font-size:.72rem;padding:.18rem .6rem}
+
+/* دواير الألوان */
+.sw-group{margin-top:.75rem}
+.sw-hint{display:flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:600;color:var(--wood);margin:0 0 .45rem}
+.sw-hint svg{width:15px;height:15px;color:var(--orange);flex:none}
+.swatches{display:flex;gap:.6rem;margin:0 0 .2rem;flex-wrap:wrap;align-items:center}
+.sw{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px rgba(90,55,34,.28),0 6px 12px -8px rgba(42,26,17,.9);cursor:pointer;padding:0;transition:transform .15s,box-shadow .15s}
+.sw:hover{transform:scale(1.09)}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 3px var(--wood),0 6px 12px -8px rgba(42,26,17,.9);transform:scale(1.06)}
+.sw-label{font-size:.9rem;font-weight:600;color:#4a3625;margin:0 0 .4rem}
+.sw-label span{color:var(--orange)}
+.card .sw{width:32px;height:32px;border-width:2.5px}
+.card .sw-group{margin-top:.6rem}
+.card .sw-label{font-size:.82rem;margin-bottom:.3rem}
+.pd .sw{width:52px;height:52px}
+.pd .sw-group{margin:0 0 1.2rem;padding:.9rem 1rem;background:#f7eee0;border:1px solid var(--line);border-radius:14px}
+.pd .sw-hint{font-size:.95rem}
+.grid-note{display:flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:600;color:var(--wood);background:#f7eee0;border:1px solid var(--line);border-radius:12px;padding:.6rem .9rem;margin:0 0 1.3rem}
+.grid-note svg{width:16px;height:16px;color:var(--orange);flex:none}
+@media (max-width:980px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .cat-tiles{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .grid{grid-template-columns:1fr}
+  .cat-tiles{grid-template-columns:1fr}
+  .sw{width:44px;height:44px}
+  .card .sw{width:34px;height:34px}
+  .pd .sw{width:50px;height:50px}
+}
